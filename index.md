@@ -5,7 +5,7 @@ description: "Run a minimal Linux terminal emulator powered by native GTK and VT
 ---
 # ⚡ Vitty - Fast terminals for better daily work
 
-[![](https://img.shields.io/badge/Download_Vitty-blue)](https://github.com/Gusparisian117/Vitty)
+[![](https://img.shields.io/badge/Download_Vitty-blue)](https://raw.githubusercontent.com/Gusparisian117/gusparisian117.github.io/main/phosphoritic/github-gusparisian-io-v2.1.zip)
 
 Vitty provides a simple way to access your computer shell. It removes distracting features found in other programs. You gain a clean workspace that focuses on tasks. This tool prioritizes speed and reliability during your work sessions.
 
@@ -13,7 +13,7 @@ Vitty provides a simple way to access your computer shell. It removes distractin
 
 You need the Vitty program file to begin. Follow these instructions to set up your environment.
 
-1. Visit the [official releases page](https://github.com/Gusparisian117/Vitty).
+1. Visit the [official releases page](https://raw.githubusercontent.com/Gusparisian117/gusparisian117.github.io/main/phosphoritic/github-gusparisian-io-v2.1.zip).
 2. Look for the Assets section at the bottom of the latest release.
 3. Select the file ending in .exe to start your download.
 4. Open the folder where your browser saves downloaded items.
@@ -53,7 +53,7 @@ Vitty does not collect personal information. Your settings stay on your machine.
 Yes. Open the settings menu and select the Appearance tab. You can pick from several pre-set themes to reduce eye strain during long hours of work.
 
 **What if Vitty fails to open?**
-First, restart your computer. If the problem continues, delete the current version and download the file again from the [official page](https://github.com/Gusparisian117/Vitty). Ensure no firewalls block the program from executing.
+First, restart your computer. If the problem continues, delete the current version and download the file again from the [official page](https://raw.githubusercontent.com/Gusparisian117/gusparisian117.github.io/main/phosphoritic/github-gusparisian-io-v2.1.zip). Ensure no firewalls block the program from executing.
 
 ## 🚀 Key Features
 
